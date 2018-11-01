@@ -1,6 +1,6 @@
 Esta solución describe como resolver 2 aspectos de la aplicación Taxicab.
 
-1.- Actualización de la Ubicación de los Automóviles.
+1.- Actualización de la Ubicación de los Automóviles.<BR/>
 2.- Notificar a los interesados en la ubicación de los Automóviles la ubicación del mismo.
 
 Para solucionar estos requerimientos se proponen 2 servicios llamados TaxiCab-WebHooksApis, TaxiCab-NotificationService, los cuales describiré a continuacion.
