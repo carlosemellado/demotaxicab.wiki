@@ -13,8 +13,9 @@ Es un web api y WebHook que permite:<BR/>
 TaxiCab-NotificationService.<BR/>
 Es una webhook receptor que recibe las notificaciones del cambio de ubicación de un automóvil. <BR/>
 <br/>
-## # Diagrama de como esta implemtada la solucion.
-<br/>
+## Diagrama de como esta implemtada la solucion.
+
+
 ![TaxiCab](https://github.com/carlosemellado/demotaxicab/blob/master/TaxiCab-Client/TaxiCab.PNG)
 
 
