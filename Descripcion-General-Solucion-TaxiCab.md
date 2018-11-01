@@ -14,3 +14,12 @@ TaxiCab-NotificationService.<BR/>
 Es una webhook receptor que recibe las notificaciones del cambio de ubicación de un automóvil. <BR/>
 <br/>
 ![TaxiCab](https://github.com/carlosemellado/demotaxicab/blob/master/TaxiCab-Client/TaxiCab.PNG)
+
+
+<br/>1.- TaxiCab-NotificationService se suscribe  a TaxiCab-WebHooksApis
+<br/>2.- TaxiCab-WebHooksApis recibe la actualización de la ubicación de los Vehiculos.
+<br/>3.- TaxiCab-WebHooksApis notifica a todos los weekhook receptores suscritos.
+<br/>4.-TaxiCab-NotificationService envía notificaciones a Amazon (No Imprentado).
+<br/>6.- TaxyCab –VehicleDeriver se suscribe  al AWS SNS.
+<br/>7.- TaxyCab –VehicleDeriver  recibe la notificaciones (No Implentado)
+
