@@ -6,7 +6,7 @@ The principal Api solution has three principal controllers:
 ### VehicleController: 
 Save and Get the location of the vehicles and notify the current location to web hook receivers the current location, the methods are:<br/><br/>
 •	GetCurrectLocation<br/>
-•	UpdateLocation (Note that the notifications are send only to the VEHICLELOCATION recibers)   <br/><br/>
+•	UpdateLocation (Note that the notifications are send only to the VEHICLELOCATION recivers)   <br/><br/>
 
 
 ![](https://github.com/carlosemellado/demotaxicab/blob/master/TaxiCab-Client/Imagenes/vehiclenotify.PNG)
@@ -32,7 +32,7 @@ Note that the Api controllers have security level.<br/>
 
 Notify the about some incident in the journey to web hook receivers.<br/>
 
-Note that the notifications are send only to the PANICBUTTON recibers.<br/>
+Note that the notifications are send only to the PANICBUTTON recivers.<br/>
 
 
 ![](https://github.com/carlosemellado/demotaxicab/blob/master/TaxiCab-Client/Imagenes/panic.PNG)
