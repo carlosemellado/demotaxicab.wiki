@@ -17,10 +17,11 @@ Manage the security of the API, the authentication type is forms, you can view t
 
 
 Note that the Api controllers have have forms authentication.<br/>
-Note that the Api controllers have security level.<br/><br/>
+Note that the Api controllers have security level.<br/>
 
 
-#PannicButtonController: 
+# PannicButtonController: 
+
 Notify the about some incident in the journey to web hook receivers.<br/>
 
 Note that the notifications are send only to the PANICBUTTON recibers.<br/>
