@@ -44,13 +44,13 @@ The solution use Unity for inject dependencies to the apis.
 
 ### Dependency Injection
 
-Note that the controller accept anyone implmentation of ITaxiCabVehicleRepository, then the  we can change for other type of repository that implment  ITaxiCabVehicleRepository inteface.
+Note that the controller accept anyone implmentation of ITaxiCabVehicleRepository, then the  we can change for other type of repository that implment  ITaxiCabVehicleRepository inteface.<br/>
 
 ![](https://github.com/carlosemellado/demotaxicab/blob/master/TaxiCab-Client/Imagenes/dependecy injection.PNG)
 
 
 
-### Repocitory
+### Sql Repository
 
 Note that the repository use local db connection, you can run the demo in local environment.
 
